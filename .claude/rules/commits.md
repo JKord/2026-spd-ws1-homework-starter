@@ -26,8 +26,8 @@ git commit -m "Reject fractional estimates" --trailer "Refs: TASK-7" --trailer "
 
 **No `Assisted-by:` trailer — on purpose.** An AI agent is a tool, like an IDE or a linter. The author who commits
 the change answers for every line of it, however it was produced, and the human reviewer answers for having judged
-it. Do not add `Assisted-by:` or `Co-Authored-By:` for tools. If agent use matters for a change, say so in the PR
-under "Agent involvement" — not in the commit.
+it. Do not add `Assisted-by:` or `Co-Authored-By:` for tools. Instead, the PR template's **"Agent involvement"**
+section is **required**: state `None`, or the tool, model and what it did (spec draft, code, tests, review).
 
 Check what git actually parsed: `git log -1 --format="%(trailers)"`.
 

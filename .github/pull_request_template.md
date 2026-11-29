@@ -24,7 +24,7 @@
 
 ## Agent involvement
 
-<!-- None, or: tool and model, what it did (spec draft, code, tests, review). Informational only: the author answers for the change, there is no Assisted-by trailer. -->
+<!-- Required, not optional: "None", or the tool and model and what it did (spec draft, code, tests, review). The author answers for the change either way; there is no Assisted-by trailer. -->
 
 ## Accountable
 
